@@ -1,7 +1,5 @@
 ## Hi there, I'm Rafaela 👋 
 
-**Rafaela-06/Rafaela-06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
 Here are some ideas to get you started:
 
 - 🔭 I’m currently studying software engineering
@@ -11,4 +9,3 @@ Here are some ideas to get you started:
 - 💬 Ask me about games, animes or cats
 - 📫 How to reach me: rafaelamenezes.ti@gmail.com
 - 😄 Pronouns: Ela/Dela
-- ⚡ Fun fact: I laugh very easily
